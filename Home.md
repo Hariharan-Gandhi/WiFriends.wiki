@@ -1,1 +1,1 @@
-Welcome to the WiFriends wiki!
+# Welcome to the WiFriends wiki!
